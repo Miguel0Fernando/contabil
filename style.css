@@ -1,0 +1,382 @@
+/* Reset básico */
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, sans-serif;
+}
+/* Texto */
+h1 {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+h3 {
+    font-size: 18px;
+    opacity: 0.8;
+}
+p{
+    margin: 15px 0px;
+    text-align: justify;
+    text-indent: 30px;
+    font-size: 1em;
+    line-height: 2em;
+
+}
+/* Barra superior */
+.top-bar {
+    background-color: #0000f9a1;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    font-size: 14px;
+}
+
+.social-icons a {
+    color: white;
+    margin-right: 10px;
+    text-decoration: none;
+}
+
+.contact-info span {
+    margin-left: 20px;
+}
+
+/* Menu principal */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 15px 20px;
+    box-shadow: 5px 5px 5px rgb(5, 21, 250);
+}
+
+.logo span {
+    display: flex;
+    align-items: center;
+    color: #0000F9;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+}
+
+
+
+.menu {
+    list-style: none;
+    display: flex;
+}
+.menu li:hover {
+    transform: scale(1.10);
+}
+
+.menu li {
+    margin: 0 15px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #0000F9;;
+    font-weight: bold;
+}
+
+.btn-cliente {
+    background-color: #0000F9;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.btn-cliente:hover {
+    background-color: #0e0eac;
+}
+/* Estilizando o banner */
+.banner {
+    background: linear-gradient(to right, rgba(6, 6, 138, 0.39), rgba(252, 252, 255, 0)), url('fundo.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    position: relative;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    background-color: #0000F9;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #002a80;
+}
+
+/* Ícone do WhatsApp */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+.whatsapp img {
+    width: 60px;
+    transition: 0.3s;
+}
+
+.whatsapp img:hover {
+    transform: scale(2.1);
+}
+/* Seção de Serviços */
+.services {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 50px;
+    background-color: white;
+}
+
+.service {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(19, 18, 18, 0.1);
+    max-width: 300px;
+    transition: transform 0.3s;
+    
+}
+
+.service:hover {
+    transform: translateY(-5px);
+}
+
+/* Ícones */
+.icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 15px;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.icon img {
+    width: 148px;
+}
+/* Responsividade */
+@media (max-width: 768px) {
+    .services {
+        flex-direction: column;
+    }
+}
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+.image img {
+    width: 480px;
+}
+.image img:hover {
+    transform: scale(1.1);
+}
+.bn {
+    color: #333;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+.stats div {
+    text-align: center;
+    font-size: 30px;
+    
+}
+
+button {
+    background-color: #004AAD;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #003080;
+}
+
+.news-section {
+    padding: 40px 20px;
+}
+
+.news-section h2 {
+    font-size: 28px;
+    color: #333;
+}
+
+.news-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.news-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 300px;
+    text-align: left;
+}
+
+.news-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.news-card h3 {
+    font-size: 18px;
+    color: #222;
+    margin-top: 10px;
+}
+
+.news-card p {
+    font-size: 14px;
+    color: #666;
+    margin: 10px 0;
+}
+
+.news-card a {
+    color: #004AAD;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.news-card a:hover {
+    text-decoration: underline;
+}
+
+.news-date {
+    display: block;
+    font-size: 12px;
+    color: #777;
+    margin-top: 5px;
+}
+
+.more-news-btn {
+    margin-top: 20px;
+    background-color: #00C8A1;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    
+}
+
+.more-news-btn:hover {
+    background-color: #009879;
+}
+
+footer {
+    background-color: #0000F9;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+.footer-logo img {
+    width: 120px;
+}
+
+.footer-logo p {
+    max-width: 250px;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.footer-menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-menu ul li {
+    margin: 8px 0;
+}
+
+.footer-menu ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-contact p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.footer-contact img {
+    width: 20px;
+}
+
+.privacy-btn {
+    background-color: #ccc;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.privacy-btn:hover {
+    background-color: #bbb;
+}
+
+.footer-social a img {
+    width: 24px;
+    margin: 5px;
+}
+
+.footer-bottom {
+    background-color: #002D6E;
+    padding: 10px;
+    font-size: 12px;
+}
+.footer-bottom p{
+    text-align: center;
+}
